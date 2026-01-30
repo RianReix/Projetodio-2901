@@ -1,0 +1,50 @@
+body{
+    background-color: #f0f0f0;
+    font-family: sans-serif;
+}
+
+.form{
+    width: 400px;
+    margin: auto;
+    padding-top: 60px;
+}
+.card{
+    box-shadow: 1px 1px 5px #ccc;
+    background-color: rgb(139, 137, 137);
+    padding: 50px;
+    border-radius: 5px;
+}
+
+.card-top{
+    text-align: center;
+}
+
+.card-group{
+    margin-bottom: 12px;
+}
+
+.card-group >label {  
+    width: 100px;
+    color: rgb(12, 8, 8);
+    display: block;
+   
+}
+
+.card-group >input{
+ border-radius: 5px ;
+ outline: 0;
+ width: 300px;
+ height: 25px;
+ padding: 5px;
+}
+
+.imglogin{
+    border-radius: 70px;
+    width: 100px;
+    box-shadow: 10px 10px 15px rgb(168, 19, 19) ;
+}
+
+.title{
+    color: aqua;
+}
+
